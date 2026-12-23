@@ -1,4 +1,4 @@
-# CE494-IB: Introduction to Bioinformatics Course Repository
+# CE549-IB: Introduction to Bioinformatics Course Repository
 
 Welcome to the repository for Introduction to Bioinformatics course at Sharif University of Technology. This repository is a comprehensive collection of assignments, exam materials, lecture slides, and additional resources.
 
